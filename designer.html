@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Thiết kế khăn len - Filson (Demo)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/designer.css" />
+  </head>
+  <body class="page-designer">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">Filson<span>*</span></a>
+        <nav class="main-nav">
+          <a href="index.html">Khăn len</a>
+          <a href="designer.html" class="active">Thiết kế khăn</a>
+        </nav>
+        <div class="header-cart">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count">0</span>
+        </div>
+      </div>
+      <div class="breadcrumb-wrapper">
+        <div class="container breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Khăn len</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="Filson-designer-wrapper" data-base-price="500000">
+          <h1 class="page-title">Thiết kế &amp; Mua hàng Khăn len</h1>
+
+          <div class="stepper-container">
+            <div class="stepper">
+              <button class="step-btn active" data-step="2">
+                <span class="step-index">1</span> Thông tin SP
+              </button>
+              <button class="step-btn" data-step="3">
+                <span class="step-index">2</span> Chọn màu &amp; size
+              </button>
+              <button class="step-btn" data-step="4">
+                <span class="step-index">3</span> Thiết kế
+              </button>
+              <button class="step-btn" data-step="5">
+                <span class="step-index">4</span> Mua hàng
+              </button>
+            </div>
+            <div class="stepper-line"></div>
+          </div>
+
+          <div class="steps-wrapper">
+            <section class="step-panel active" data-step-panel="2">
+              <h2>Thông tin sản phẩm</h2>
+              <p>
+                Khăn len thêu chữ/biểu tượng theo yêu cầu.
+              </p>
+              <ul class="check-list">
+                <li>Chọn chất len, màu khăn, thêm text &amp; icon.</li>
+                <li>Kéo thả để căn vị trí text/icon trong khung thêu.</li>
+                <li>Chọn font chữ khác nhau cho text.</li>
+              </ul>
+            </section>
+
+            <section class="step-panel" data-step-panel="3">
+              <div class="two-cols">
+                <div class="option-card">
+                  <h3>Chất len</h3>
+                  <div class="option-group" id="material-options">
+                    <button class="pill-option active" data-material="cashmere" data-price-mod="0">Len Cashmere</button>
+                    <button class="pill-option" data-material="cashmere-ke" data-price-mod="30000">Len Cashmere kẻ (+30.000đ)</button>
+                  </div>
+                </div>
+                <div class="option-card">
+                  <h3>Màu khăn</h3>
+                  <p class="hint">Chọn màu để đổi màu nền khăn ở bước thiết kế.</p>
+                  <div class="option-group color-options" id="color-options">
+                    <button class="pill-option active" data-color="xam-nhat" data-hex="#b2b2b2">Xám nhạt</button>
+                    <button class="pill-option" data-color="be" data-hex="#d8c3a5">Be</button>
+                    <button class="pill-option" data-color="nau-dam" data-hex="#7c4a21">Nâu đậm</button>
+                    <button class="pill-option" data-color="xanh-navy" data-hex="#2b3a67">Xanh navy</button>
+                    <button class="pill-option" data-color="tim-keo" data-hex="#7c4b8a">Tím kẹo</button>
+                    <button class="pill-option" data-color="trang-kem" data-hex="#f5f1e8">Trắng kem</button>
+                    <button class="pill-option" data-color="xam-dam" data-hex="#686868">Xám đậm</button>
+                    <button class="pill-option" data-color="den" data-hex="#222222">Đen</button>
+                    <button class="pill-option" data-color="do-do" data-hex="#b83435">Đỏ đỏ</button>
+                    <button class="pill-option" data-color="hong-cam" data-hex="#f28b82">Hồng cam</button>
+                    <button class="pill-option" data-color="hong-dau" data-hex="#e17188">Hồng dâu</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="step-panel" data-step-panel="4">
+              <h2 class="sub-title">Bước 2: Thiết kế trên canvas</h2>
+              <div class="designer-layout">
+                <div class="preview-card">
+                  <div class="scarf-preview">
+                    <div class="scarf-base" id="scarf-base">
+                      <img src="assets/img/scarf-base.png" alt="Khăn len base" />
+                    </div>
+                    <div style="position:absolute;top:40%;left:50%;transform:translate(-50%, -50%);width:100%;z-index:2;text-align:center;pointer-events:none;">
+                      <span class="embroidery-hint">*Đặt hình thêu giữa khung</span>
+                    </div>
+                    <div class="embroidery-area" id="design-area"></div>
+                  </div>
+                  <p class="hint-small">*Giới hạn thêu 12 ký tự + 2 icon. Kéo thả để di chuyển từng phần tử.</p>
+                </div>
+                <div class="designer-controls">
+                  <div class="option-card">
+                    <h3>Thêm Text</h3>
+                    <div class="field">
+                      <label for="text-input">Nội dung text</label>
+                      <input id="text-input" type="text" placeholder="Ví dụ: Filson, Happy..." maxlength="12" />
+                    </div>
+                    <div class="field-inline">
+                      <div class="field">
+                        <label for="text-color">Màu chữ</label>
+                        <input id="text-color" type="color" value="#ffffff" />
+                      </div>
+                      <div class="field">
+                        <label for="text-size">Cỡ chữ</label>
+                        <input id="text-size" type="range" min="16" max="40" value="24" />
+                      </div>
+                    </div>
+                    <div class="field">
+                      <label for="text-font">Font chữ</label>
+                      <select id="text-font">
+                        <option value="'Playfair Display', 'Times New Roman', serif">Thanh lịch (Playfair)</option>
+                        <option value="'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Hiện đại (Montserrat)</option>
+                        <option value="'Great Vibes', cursive">Viết tay mềm (Great Vibes)</option>
+                      </select>
+                    </div>
+                    <button id="btn-add-text" class="btn-primary btn-sm">Thêm Text</button>
+                  </div>
+
+                  <div class="option-card">
+                    <h3>Thêm icon (file resource)</h3>
+                    <p class="hint-small">Chọn 1 icon, sau đó bấm "Thêm Icon".</p>
+                    <div class="icon-choices" id="icon-choices">
+                      <button class="icon-choice active" data-icon-src="assets/icons/icon-heart.svg">
+                        <img src="assets/icons/icon-heart.svg" alt="Tim" />
+                      </button>
+                      <button class="icon-choice" data-icon-src="assets/icons/icon-star.svg">
+                        <img src="assets/icons/icon-star.svg" alt="Sao" />
+                      </button>
+                      <button class="icon-choice" data-icon-src="assets/icons/icon-flower.svg">
+                        <img src="assets/icons/icon-flower.svg" alt="Hoa" />
+                      </button>
+                      <button class="icon-choice" data-icon-src="assets/icons/icon-gift.svg">
+                        <img src="assets/icons/icon-gift.svg" alt="Quà" />
+                      </button>
+                      <button class="icon-choice" data-icon-src="assets/icons/icon-sparkle.svg">
+                        <img src="assets/icons/icon-sparkle.svg" alt="Lấp lánh" />
+                      </button>
+                    </div>
+                    <button id="btn-add-icon" class="btn-secondary btn-sm">Thêm Icon</button>
+                  </div>
+
+                  <div class="option-card">
+                    <h3>Chỉnh sửa phần tử đang chọn</h3>
+                    <p class="hint-small">Click vào phần tử trên khăn để chọn. Sau đó có thể chỉnh màu, cỡ chữ hoặc xoá.</p>
+                    <div class="field-inline">
+                      <button id="btn-delete-selected" class="btn-secondary btn-sm">Xoá phần tử</button>
+                      <button id="btn-clear-all" class="btn-secondary btn-sm">Xoá tất cả</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="step-panel" data-step-panel="5">
+              <h2>Ảnh đã thiết kế &amp; Thông tin thiết kế</h2>
+              <div class="designer-layout final-step">
+                <div class="preview-card">
+                  <h3>Ảnh đã thiết kế</h3>
+                  <div class="scarf-preview final-preview">
+                    <div class="scarf-base" id="scarf-base-final">
+                      <img src="assets/img/scarf-base.png" alt="Khăn len base" />
+                    </div>
+                    <div class="embroidery-area" id="design-area-final"></div>
+                  </div>
+                </div>
+                <div class="summary-card">
+                  <h3>Thông tin thiết kế</h3>
+                  <pre id="summary-output" class="summary-output"></pre>
+                  <button id="btn-generate-summary" class="btn-secondary">Cập nhật tóm tắt</button>
+                  <button id="btn-send-server" class="btn-primary">Gửi thiết kế lên server (XAMPP)</button>
+                  <p id="server-response" class="hint-small"></p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <div class="bottom-bar">
+            <div class="price-block">
+              <span>Giá sản phẩm:</span>
+              <strong id="price-value">500.000 đ</strong>
+            </div>
+            <div class="bottom-actions">
+              <button id="btn-prev" class="btn-secondary">← QUAY LẠI</button>
+              <button id="btn-next" class="btn-primary">TIẾP THEO →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-left">
+        <h2 class="brand">Filson Emproidery Thêu tên nghệ thuật</h2>
+
+        <p>Địa chỉ: Nam Từ Liêm, Hà Nội</p>
+        <p>Mã số doanh nghiệp: xxxxxxxxxx | Ngày cấp: xx/xx/xx | Nơi cấp: Tp. Hà Nội</p>
+        <p>Hotline: 0889975983</p>
+        <p>Email:</p>
+      </div>
+
+      <div class="footer-right">
+        <h2>More about us</h2>
+        <div class="social-icons">
+          <a href="#"><img src="assets/icons/thread.svg" alt="Threads"></a>
+          <a href="#"><img src="assets/icons/insta.svg" alt="Instagram"></a>
+          <a href="#"><img src="assets/icons/tiktok.svg" alt="TikTok"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      Copyright © 2025 Filson. All Rights Reserved. Design by Noisy693
+    </div>
+  </footer>
+
+
+    <script>
+      window.Filson_SCARF = {
+        apiUrl: "api/save-design.php"
+      };
+    </script>
+    <script src="assets/js/designer.js"></script>
+  </body>
+</html>
